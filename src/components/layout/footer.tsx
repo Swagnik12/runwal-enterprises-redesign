@@ -4,7 +4,9 @@ import { Logo } from "@/components/layout/logo";
 import { Container } from "@/components/ui/container";
 import {
   conceptDisclaimer,
+  enquiryHref,
   primaryNavigation,
+  projectCategoryHref,
   projectCategories,
 } from "@/lib/site";
 
@@ -72,7 +74,7 @@ export function Footer() {
                 <li key={category.title}>
                   <Link
                     className="inline-flex min-h-11 items-center text-sm text-ivory/70 transition-colors duration-300 ease-editorial hover:text-ivory"
-                    href={`/#portfolio-${category.slug}`}
+                    href={projectCategoryHref(category.slug)}
                   >
                     {category.title}
                   </Link>
@@ -83,14 +85,17 @@ export function Footer() {
 
           <div>
             <h2 className="text-[0.6rem] font-medium uppercase tracking-[0.3em] text-gold">
-              Contact
+              Contact / Enquiry
             </h2>
             <p className="mt-4 text-sm leading-7 text-ivory/70">
               Mumbai, Maharashtra
             </p>
-            <p className="mt-2 text-xs leading-6 text-ivory/45">
-              [Contact details - to be confirmed]
-            </p>
+            <Link
+              className="mt-2 inline-flex min-h-11 items-center text-sm text-ivory/70 underline decoration-gold/50 underline-offset-4 transition-colors duration-300 ease-editorial hover:text-ivory"
+              href={enquiryHref}
+            >
+              Contact / Enquiry
+            </Link>
           </div>
         </div>
 

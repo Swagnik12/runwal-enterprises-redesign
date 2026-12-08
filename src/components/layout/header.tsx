@@ -1,9 +1,10 @@
 import Link from "next/link";
 
+import { DesktopNavigation } from "@/components/layout/desktop-nav";
 import { MobileNav } from "@/components/layout/mobile-nav";
 import { Logo } from "@/components/layout/logo";
 import { Container } from "@/components/ui/container";
-import { enquiryHref, primaryNavigation } from "@/lib/site";
+import { enquiryHref } from "@/lib/site";
 
 export function Header() {
   return (
@@ -11,24 +12,7 @@ export function Header() {
       <Container className="flex h-[4.5rem] items-center justify-between gap-4 lg:h-20">
         <Logo className="shrink-0" />
 
-        <nav
-          aria-label="Primary"
-          className="hidden items-center gap-7 lg:flex xl:gap-9"
-        >
-          {primaryNavigation.map((item) => (
-            <Link
-              className="group relative py-2 text-[0.66rem] font-medium uppercase tracking-[0.24em] text-navy/70 transition-colors duration-300 ease-editorial hover:text-navy"
-              href={item.href}
-              key={item.href}
-            >
-              {item.label}
-              <span
-                aria-hidden="true"
-                className="absolute inset-x-0 bottom-0 h-px origin-left scale-x-0 bg-gold transition-transform duration-300 ease-editorial group-hover:scale-x-100 group-focus-visible:scale-x-100"
-              />
-            </Link>
-          ))}
-        </nav>
+        <DesktopNavigation />
 
         <div className="flex items-center gap-3">
           <Link

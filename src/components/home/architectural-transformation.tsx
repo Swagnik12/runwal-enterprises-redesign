@@ -184,7 +184,7 @@ export function ArchitecturalTransformation() {
       className="overflow-hidden border-b border-navy/10"
       ref={sectionRef}
     >
-      <div className="mx-auto flex min-h-[90svh] w-full max-w-7xl flex-col items-center justify-center px-6 py-20 sm:px-8 sm:py-24 lg:px-12">
+      <div className="mx-auto flex min-h-[62svh] w-full max-w-7xl flex-col items-center justify-center px-6 py-8 sm:min-h-[66svh] sm:px-8 sm:py-12 lg:px-12 lg:py-14">
         <p className="flex items-center gap-4 text-center text-[0.58rem] font-medium uppercase tracking-[0.3em] text-navy/55">
           <span aria-hidden="true" className="h-px w-8 bg-gold/80" />
           A shared foundation
@@ -193,9 +193,9 @@ export function ArchitecturalTransformation() {
 
         <svg
           aria-hidden="true"
-          className="mt-8 h-auto w-full max-w-[58rem] overflow-visible"
+          className="mb-[max(-7.222222%,-67px)] mt-[max(-8.333333%,-77px)] h-auto w-full max-w-[58rem] overflow-visible"
           fill="none"
-          viewBox="0 0 900 440"
+          viewBox="0 0 900 460"
           xmlns="http://www.w3.org/2000/svg"
         >
           <g
@@ -253,13 +253,13 @@ export function ArchitecturalTransformation() {
         </svg>
 
         <h2
-          className="mt-5 max-w-4xl text-center font-serif text-[clamp(2.5rem,6.1vw,5.25rem)] font-normal leading-[0.98] tracking-[-0.035em] text-navy"
+          className="mt-3 w-full max-w-6xl text-center font-serif text-[clamp(2.5rem,6.1vw,5.25rem)] font-normal leading-[1.05] tracking-[-0.035em] text-navy"
           id="transformation-title"
           ref={statementRef}
         >
           Where people live, work and gather.
         </h2>
-        <p className="mt-5 text-center text-[0.58rem] font-medium uppercase tracking-[0.26em] text-navy/45">
+        <p className="mt-3 text-center text-[0.58rem] font-medium uppercase tracking-[0.26em] text-navy/45">
           Residential · Commercial · Retail
         </p>
       </div>

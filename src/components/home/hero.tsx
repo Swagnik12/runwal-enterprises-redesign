@@ -31,15 +31,15 @@ export function Hero() {
           </h1>
 
           <p className="mt-8 max-w-xl text-[0.98rem] leading-8 text-charcoal/80 sm:text-lg">
-            A concept redesign exploring the residential, commercial and retail
-            world of Runwal Enterprises — where architecture, material and
-            everyday life meet.
+            Runwal Enterprises is an independent venture within the Runwal
+            Group, whose published history begins with Runwal Park in 1978.
+            Its portfolio spans residential, commercial and retail development.
           </p>
 
           <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center">
             <Link
               className="inline-flex min-h-12 items-center justify-center gap-3 border border-navy bg-navy px-6 text-[0.64rem] font-medium uppercase tracking-[0.24em] text-ivory transition-colors duration-300 ease-editorial hover:border-gold hover:bg-gold hover:text-navy"
-              href="/#portfolio"
+              href="/projects"
             >
               Explore the portfolio
               <ArrowRight className="size-4" />

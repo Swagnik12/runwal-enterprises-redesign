@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Runwal Enterprises — Concept Redesign
 
-## Getting Started
+An independent concept redesign prepared for the Garage Collective AI Trainee
+assessment. It is not the official Runwal Enterprises website.
 
-First, run the development server:
+## Run locally
+
+Requires Node.js and npm.
 
 ```bash
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Routes
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `/` — Home
+- `/projects` — Project listing and filters
+- `/projects/7-mahalaxmi` — Captured 7 Mahalaxmi project information
+- `/about` — About, leadership, philosophy, and awards
+- `/nri-corner` — Informational NRI concept page
+- `/contact` — Captured contact details and enquiry-form demonstration
 
-## Learn More
+Project facts and official image sources are documented in
+[`docs/image-sources.md`](./docs/image-sources.md). The imagery is authorized
+for this assessment; underlying copyright remains with its respective owner.
 
-To learn more about Next.js, take a look at the following resources:
+## Validation
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npx eslint .
+npm run build
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+To serve a production build locally, run `npm run start` after building.
 
-## Deploy on Vercel
+## Assessment and privacy notes
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- All routes intentionally emit `noindex`/`nofollow` metadata for the
+  assessment concept.
+- The enquiry form validates in the browser only. It does not transmit or
+  store submitted information.
+- Project and company details are presented with source-capture disclosures;
+  unverified services, availability, prices, and aggregate figures are not
+  represented as current facts.
+- No environment variables are required by the application.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Deployment
+
+Deploy as a standard Next.js application using the locked dependencies and
+the production build. Keep the assessment noindex settings in place for review.
+Only change indexing behavior with explicit approval if a public, searchable
+site is intended.

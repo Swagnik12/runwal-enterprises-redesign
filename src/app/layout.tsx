@@ -62,6 +62,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="en"
       className={`${displaySerif.variable} ${bodySans.variable}`}
+      data-scroll-behavior="smooth"
     >
       <body className="flex min-h-screen flex-col bg-ivory font-sans text-charcoal antialiased">
         <a

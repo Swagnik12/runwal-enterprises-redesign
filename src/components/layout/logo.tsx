@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 import { cn } from "@/lib/cn";
@@ -8,8 +9,17 @@ type LogoProps = {
 };
 
 export function Logo({ tone = "dark", className }: LogoProps) {
-  const wordmark = tone === "light" ? "text-ivory" : "text-navy";
-  const descriptor = tone === "light" ? "text-ivory/55" : "text-navy/55";
+  const image = (
+    <Image
+      alt="Runwal Enterprises logo"
+      className="h-16 w-auto object-contain"
+      height={157}
+      loading="eager"
+      src="/runwal-logo-transparent.png"
+      unoptimized
+      width={188}
+    />
+  );
 
   return (
     <Link
@@ -20,32 +30,11 @@ export function Logo({ tone = "dark", className }: LogoProps) {
       )}
       href="/"
     >
-      <span
-        aria-hidden="true"
-        className="grid size-10 shrink-0 place-items-center border border-gold/70 transition-colors duration-300 ease-editorial group-hover:border-gold"
-      >
-        <span className="font-serif text-[1.6rem] leading-none text-gold">
-          R
-        </span>
-      </span>
-      <span className="flex flex-col leading-none">
-        <span
-          className={cn(
-            "font-serif text-[1.3rem] font-medium tracking-[0.16em]",
-            wordmark,
-          )}
-        >
-          RUNWAL
-        </span>
-        <span
-          className={cn(
-            "mt-1 text-[0.55rem] font-medium uppercase tracking-[0.36em]",
-            descriptor,
-          )}
-        >
-          Enterprises
-        </span>
-      </span>
+      {tone === "light" ? (
+        <span className="inline-flex bg-ivory p-1">{image}</span>
+      ) : (
+        image
+      )}
     </Link>
   );
 }
